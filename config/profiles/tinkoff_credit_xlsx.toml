@@ -1,0 +1,20 @@
+# Тинькофф: XLSX по КРЕДИТНОЙ карте — отдельный счёт и отдельный файл выписки.
+
+name = "Тинькофф · XLSX (кредитная карта)"
+
+[source]
+kind          = "xlsx"
+account_id    = "tinkoff-credit"
+file_patterns = ["*tinkoff*credit*.xlsx", "*tinkoff*credit*.xls", "*credit*card*.xlsx"]
+sheet         = 0
+
+[header]
+auto         = true
+date         = "Дата операции"
+amount       = "Сумма операции"
+currency     = "Валюта операции"
+purpose      = "Описание"
+counterparty = "Контрагент"
+balance      = "Остаток"
+bank_category = "Категория"
+mcc          = "MCC"

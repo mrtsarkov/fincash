@@ -1,0 +1,24 @@
+# Сбербанк: CSV из интернет-банка (cp1251, разделитель ";").
+# Файл-образец лежит в data/demo/raw/sber/ — откройте и сверьте имена колонок.
+
+name = "Сбербанк · CSV"
+
+[source]
+kind          = "csv"
+account_id    = "sber-main"
+file_patterns = ["*sber*.csv"]
+delimiter     = "auto"     # auto | ";" | "," | "\t"
+encoding      = "auto"     # auto | utf-8-sig | cp1251
+
+[header]
+auto         = true        # искать строку заголовка в первых 20 строках
+date         = "Дата операции"
+value_date   = "Дата проводки"
+amount       = "Сумма операции"
+currency     = "Валюта операции"
+purpose      = "Описание"
+counterparty = "Контрагент"
+balance      = "Остаток"
+bank_category = "Категория"
+card         = "Номер карты"
+mcc          = "MCC"

@@ -1,0 +1,22 @@
+# Тинькофф: XLSX по ДЕБЕТОВОЙ карте.
+# У выгрузки сверху несколько служебных строк (шапка банка) — заголовок таблицы
+# ищется автоматически, поэтому точные номера строк указывать не нужно.
+
+name = "Тинькофф · XLSX (дебетовая карта)"
+
+[source]
+kind          = "xlsx"
+account_id    = "tinkoff-main"
+file_patterns = ["*tinkoff*debit*.xlsx", "*tinkoff*debit*.xls"]
+sheet         = 0
+
+[header]
+auto         = true
+date         = "Дата операции"
+amount       = "Сумма операции"
+currency     = "Валюта операции"
+purpose      = "Описание"
+counterparty = "Контрагент"
+balance      = "Остаток"
+bank_category = "Категория"
+mcc          = "MCC"

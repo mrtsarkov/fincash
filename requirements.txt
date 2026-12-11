@@ -1,0 +1,12 @@
+# fincash — зависимости (всё остальное — стандартная библиотека Python 3.11+)
+#
+#   python -m pip install -r requirements.txt
+#
+# pypdf            — чтение PDF-выписок (БКС, Сбербанк, Озон Банк и т.п.)
+# openpyxl         — чтение XLSX-выписок и лист «Операции» в Excel-отчёте
+# python-dateutil  — разбор дат в свободном формате в назначениях платежей
+# pandas           — быстрый экспорт XLSX (если нет, отчёт всё равно собирается)
+pypdf>=4.0
+openpyxl>=3.1
+python-dateutil>=2.8
+pandas>=2.0

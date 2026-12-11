@@ -1,0 +1,6 @@
+name = "Сбербанк · PDF-выписка"
+[source]
+kind = "pdf"
+parser = "sber"
+detect = "Выписка по платёжному счёту|ПАО Сбербанк"
+account_from_file = true

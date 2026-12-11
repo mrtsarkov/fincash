@@ -1,0 +1,199 @@
+# ============================================================================
+#  Дерево категорий. type решает, как операция попадает в отчёт:
+#    income     — доход
+#    expense    — расход
+#    fee        — комиссия банка (расход, но показывается отдельной строкой)
+#    transfer   — перевод между своими счетами: ВЫКЛЮЧЕН из доходов и расходов
+#    cash       — снятие наличных: выключено из P&L, но видно как «слепая зона»
+#    refund     — возврат: уменьшает расход, а НЕ увеличивает доход
+#    investment — перевод в инвестиции (выключен из P&L)
+#    excluded   — служебное
+#    uncertain  — непонятное: считается по направлению, но помечается флагом
+#  group — просто заголовок для отчёта/Excel.
+# ============================================================================
+
+[[categories]]
+name = "Зарплата"
+type = "income"
+group = "Доходы"
+color = "#2e7d32"
+
+[[categories]]
+name = "Проценты и кэшбэк"
+type = "income"
+group = "Доходы"
+color = "#66bb6a"
+
+[[categories]]
+name = "Прочие доходы"
+type = "income"
+group = "Доходы"
+color = "#a5d6a7"
+
+[[categories]]
+name = "Возвраты"
+type = "refund"
+group = "Доходы"
+color = "#26a69a"
+
+[[categories]]
+name = "Продукты"
+type = "expense"
+group = "Расходы"
+color = "#ef5350"
+
+[[categories]]
+name = "Кафе и рестораны"
+type = "expense"
+group = "Расходы"
+color = "#ff7043"
+
+[[categories]]
+name = "Транспорт"
+type = "expense"
+group = "Расходы"
+color = "#ffa726"
+
+[[categories]]
+name = "Такси"
+type = "expense"
+group = "Расходы"
+color = "#ffca28"
+
+[[categories]]
+name = "Жильё и коммуналка"
+type = "expense"
+group = "Расходы"
+color = "#8d6e63"
+
+[[categories]]
+name = "Связь и интернет"
+type = "expense"
+group = "Расходы"
+color = "#42a5f5"
+
+[[categories]]
+name = "Подписки и сервисы"
+type = "expense"
+group = "Расходы"
+color = "#7e57c2"
+
+[[categories]]
+name = "Здоровье и аптека"
+type = "expense"
+group = "Расходы"
+color = "#26c6da"
+
+[[categories]]
+name = "Одежда и обувь"
+type = "expense"
+group = "Расходы"
+color = "#ec407a"
+
+[[categories]]
+name = "Техника и электроника"
+type = "expense"
+group = "Расходы"
+color = "#5c6bc0"
+
+[[categories]]
+name = "Дом и быт"
+type = "expense"
+group = "Расходы"
+color = "#78909c"
+
+[[categories]]
+name = "Развлечения"
+type = "expense"
+group = "Расходы"
+color = "#ab47bc"
+
+[[categories]]
+name = "Путешествия"
+type = "expense"
+group = "Расходы"
+color = "#29b6f6"
+
+[[categories]]
+name = "Автомобиль"
+type = "expense"
+group = "Расходы"
+color = "#8e24aa"
+
+[[categories]]
+name = "Образование"
+type = "expense"
+group = "Расходы"
+color = "#5e35b1"
+
+[[categories]]
+name = "Госуслуги и налоги"
+type = "expense"
+group = "Расходы"
+color = "#6d4c41"
+
+[[categories]]
+name = "Страхование"
+type = "expense"
+group = "Расходы"
+color = "#455a64"
+
+[[categories]]
+name = "Подарки и помощь"
+type = "expense"
+group = "Расходы"
+color = "#d81b60"
+
+[[categories]]
+name = "Проценты по кредитам"
+type = "expense"
+group = "Расходы"
+color = "#c62828"
+
+[[categories]]
+name = "Переводы физлицам"
+type = "expense"
+group = "Расходы"
+color = "#f4511e"
+
+[[categories]]
+name = "Комиссии банка"
+type = "fee"
+group = "Служебное"
+color = "#9e9e9e"
+
+[[categories]]
+name = "Переводы между своими счетами"
+type = "transfer"
+group = "Служебное"
+color = "#90a4ae"
+
+[[categories]]
+name = "Переводы вне выписок"
+type = "transfer"
+group = "Служебное"
+color = "#b39ddb"
+
+[[categories]]
+name = "Наличные (не разобрано)"
+type = "cash"
+group = "Служебное"
+color = "#b0bec5"
+
+[[categories]]
+name = "Инвестиции"
+type = "investment"
+group = "Служебное"
+color = "#00897b"
+
+[[categories]]
+name = "Погашение кредитов"
+type = "transfer"
+group = "Служебное"
+color = "#a1887f"
+
+[[categories]]
+name = "Без категории"
+type = "uncertain"
+group = "Требует разбора"
+color = "#e53935"

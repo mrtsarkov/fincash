@@ -1,0 +1,6 @@
+name = "Озон Банк · PDF-справка"
+[source]
+kind = "pdf"
+parser = "ozon"
+detect = "ООО «ОЗОН Банк»|Справка о движении средств"
+account_from_file = true

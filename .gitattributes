@@ -1,0 +1,20 @@
+# Нормализация переводов строк и двоичные файлы
+* text=auto eol=lf
+
+# Windows-скрипты должны остаться с CRLF: cmd.exe ломается на LF-файлах
+*.cmd   text eol=crlf
+*.bat   text eol=crlf
+
+# Python, конфиги, документация
+*.py    text eol=lf
+*.toml  text eol=lf
+*.md    text eol=lf
+*.csv   text eol=lf
+*.json  text eol=lf
+
+# Двоичные файлы
+*.png   binary
+*.jpg   binary
+*.pdf   binary
+*.xlsx  binary
+*.sqlite binary

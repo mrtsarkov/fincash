@@ -1,0 +1,34 @@
+# Личные данные — не в git
+data/
+reports/
+config/accounts.local.toml
+
+# Базы
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Ключи и секреты
+*.key
+.env
+.env.*
+
+# Редакторы и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Прочее
+*.log
+~$*
